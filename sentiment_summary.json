@@ -1,6 +1,18 @@
 {
-  "updated": "20261127",
+  "updated": "20261128",
   "days": [
+    {
+      "date": "20261128",
+      "label": "11月28日",
+      "total": 6,
+      "pos": 5,
+      "neg": 0,
+      "neu": 1,
+      "pos_pct": 83.3,
+      "neg_pct": 0.0,
+      "neu_pct": 16.7,
+      "negatives": []
+    },
     {
       "date": "20261127",
       "label": "11月27日",
@@ -231,18 +243,6 @@
           "city": "许昌"
         }
       ]
-    },
-    {
-      "date": "20261121",
-      "label": "11月21日",
-      "total": 17,
-      "pos": 10,
-      "neg": 0,
-      "neu": 7,
-      "pos_pct": 58.8,
-      "neg_pct": 0.0,
-      "neu_pct": 41.2,
-      "negatives": []
     }
   ]
 }
