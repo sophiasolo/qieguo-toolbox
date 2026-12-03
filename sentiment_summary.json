@@ -5,11 +5,11 @@
       "date": "20261202",
       "label": "12月2日",
       "total": 19,
-      "pos": 13,
-      "neg": 2,
+      "pos": 14,
+      "neg": 1,
       "neu": 4,
-      "pos_pct": 68.4,
-      "neg_pct": 10.5,
+      "pos_pct": 73.7,
+      "neg_pct": 5.3,
       "neu_pct": 21.1,
       "negatives": [
         {
@@ -20,15 +20,6 @@
           "url": "https://tousu.sina.com.cn/complaint/view/17403279019/?sld=9f9301b5b14b5466995435ffc89968e2",
           "category": "黑猫投诉",
           "city": "济南"
-        },
-        {
-          "time": "19:48",
-          "platform": "新浪微博",
-          "title": "切果now便宜",
-          "summary": "切果now便宜我特别想吃猕猴桃 但一份果切动不动就20太贵了 但要是在网上买一箱 很便宜只要十几块有很多个 但是我在评论区发现他快递盒子直接就是那种送礼的果盒 我想象要把他从快递站拿出来再运回宿舍再爬到四楼中间要n个人看到我的果盒我就很羞耻 所以我到现在都没吃到猕猴桃 ​",
-          "url": "https://weibo.com/7373419150/Ru6zj8u7A#ca213bc84e4eb3d3a79562f843d22595",
-          "category": "价格投诉",
-          "city": "北京"
         }
       ]
     },
