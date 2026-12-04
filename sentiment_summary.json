@@ -4,14 +4,32 @@
     {
       "date": "20261203",
       "label": "12月3日",
-      "total": 21,
+      "total": 22,
       "pos": 14,
-      "neg": 1,
-      "neu": 6,
-      "pos_pct": 66.7,
-      "neg_pct": 4.8,
-      "neu_pct": 28.6,
+      "neg": 3,
+      "neu": 5,
+      "pos_pct": 63.6,
+      "neg_pct": 13.6,
+      "neu_pct": 22.7,
       "negatives": [
+        {
+          "time": "20:47",
+          "platform": "抖音",
+          "title": "梅开二度，我真的生气了#切果now",
+          "summary": "梅开二度，我真的生气了#切果now｜平台情感标签：厌恶/愤怒（attitude=2、weight=267）；同作者277 当日15:51 已先发一帖「你切了么#切果now」（团购商品：干噎酸奶·羊角蜜夹干噎酸奶200g）",
+          "url": "https://www.iesdouyin.com/share/video/7715058507032755307#ocr",
+          "category": "出品品质",
+          "city": "佳木斯"
+        },
+        {
+          "time": "15:51",
+          "platform": "抖音",
+          "title": "你切了么#切果now",
+          "summary": "团购页截图：切果NOW【干噎酸奶】羊角蜜夹干噎酸奶200g 赠叉子 第1件¥17.9；平台情感标签：愤怒/厌恶；同作者277 当晚20:47 再发「梅开二度，我真的生气了」，为同人同日第二次负面发声",
+          "url": "https://www.iesdouyin.com/share/video/7714982244988923627#ocr",
+          "category": "出品品质",
+          "city": "佳木斯"
+        },
         {
           "time": "00:22",
           "platform": "新浪微博",
