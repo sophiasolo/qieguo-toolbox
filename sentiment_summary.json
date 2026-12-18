@@ -4,23 +4,14 @@
     {
       "date": "20261217",
       "label": "12月17日",
-      "total": 41,
+      "total": 40,
       "pos": 22,
-      "neg": 2,
+      "neg": 1,
       "neu": 17,
-      "pos_pct": 53.7,
-      "neg_pct": 4.9,
-      "neu_pct": 41.5,
+      "pos_pct": 55.0,
+      "neg_pct": 2.5,
+      "neu_pct": 42.5,
       "negatives": [
-        {
-          "time": "08:55",
-          "platform": "抖音",
-          "title": "我家可丑了，还招虫子",
-          "summary": "我家可丑了，还招虫子切果NOW",
-          "url": "https://www.iesdouyin.com/share/video/7720054687105835186####7720070223470838563#ocr",
-          "category": "食品安全-异物",
-          "city": "滨州"
-        },
         {
           "time": "07:13",
           "platform": "黑猫投诉",
